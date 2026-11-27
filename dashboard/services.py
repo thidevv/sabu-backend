@@ -6,7 +6,7 @@ from orders.models import Pedido, StatusPedido
 
 CACHE_KEY_RESUMO = 'dashboard:resumo:v1'
 
-CACHE_TTL_SEGUNDOS = 60 * 15
+CACHE_TTL_SEGUNDOS = 60 * 5
 
 
 def _calcular_resumo():
