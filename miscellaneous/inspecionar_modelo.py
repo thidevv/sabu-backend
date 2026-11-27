@@ -2,7 +2,7 @@
 from pathlib import Path
 import joblib
 
-caminho = Path("intelligence/ml/modelo_sabu.pkl")
+caminho = Path("../intelligence/ml/modelo_sabu.pkl")
 
 # Carregue somente arquivos que você criou ou cuja origem confia.
 artefato = joblib.load(caminho)
